@@ -1,0 +1,11 @@
+# Cloudflare Wrangler cache
+.wrangler/
+
+# Node
+node_modules/
+npm-debug.log*
+
+# Environment variables (never commit secrets)
+.env
+.env.local
+.dev.vars
